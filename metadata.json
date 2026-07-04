@@ -1,0 +1,6 @@
+{
+  "name": "VitaSync",
+  "description": "A comprehensive daily chronic disease management application featuring personalized diets, real-time medication & mealtime alarms, symptom tracking, interactive doctor consultations, and a pharmacy ordering portal.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
